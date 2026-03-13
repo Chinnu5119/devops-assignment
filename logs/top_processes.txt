@@ -1,0 +1,11 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.3  22256 12764 ?        Ss   10:08   0:03 /sbin/init
+root          50  0.0  0.4  66816 18928 ?        S<s  10:08   0:00 /usr/lib/systemd/systemd-journald
+root        2601  0.0  0.3 1756620 12800 ?       Ssl  10:39   0:00 /usr/libexec/wsl-pro-service
+root         217  0.0  0.5 107024 22272 ?        Ssl  10:08   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          98  0.0  0.1  25640  6656 ?        Ss   10:08   0:00 /usr/lib/systemd/systemd-udevd
+root         181  0.0  0.2  18156  8320 ?        Ss   10:08   0:00 /usr/lib/systemd/systemd-logind
+message+     174  0.0  0.1   9628  4992 ?        Ss   10:08   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+systemd+     146  0.0  0.3  21460 12672 ?        Ss   10:08   0:00 /usr/lib/systemd/systemd-resolved
+syslog       205  0.0  0.1 222508  4992 ?        Ssl  10:08   0:00 /usr/sbin/rsyslogd -n -iNONE
+systemd+     150  0.0  0.1  91028  7680 ?        Ssl  10:08   0:00 /usr/lib/systemd/systemd-timesyncd

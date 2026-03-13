@@ -1,0 +1,29 @@
+[Fri Mar 13 10:45:56 UTC 2026] Starting Nginx backup...
+tar: Removing leading `/' from member names
+tar: Removing leading `/' from hard link targets
+[Fri Mar 13 10:45:56 UTC 2026] Backup created: /backups/nginx_backup_2026-03-13.tar.gz
+[Fri Mar 13 10:45:56 UTC 2026] Verifying backup integrity...
+etc/nginx/
+etc/nginx/fastcgi_params
+etc/nginx/modules-available/
+etc/nginx/fastcgi.conf
+etc/nginx/modules-enabled/
+etc/nginx/mime.types
+etc/nginx/conf.d/
+etc/nginx/snippets/
+etc/nginx/snippets/snakeoil.conf
+etc/nginx/snippets/fastcgi-php.conf
+etc/nginx/sites-available/
+etc/nginx/sites-available/default
+etc/nginx/win-utf
+etc/nginx/proxy_params
+etc/nginx/sites-enabled/
+etc/nginx/sites-enabled/default
+etc/nginx/nginx.conf
+etc/nginx/uwsgi_params
+etc/nginx/koi-win
+etc/nginx/koi-utf
+etc/nginx/scgi_params
+usr/share/nginx/html/
+usr/share/nginx/html/index.html
+[Fri Mar 13 10:45:56 UTC 2026] Nginx backup completed successfully.
